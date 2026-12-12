@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurora Skin | Daily Glow Serum</title>
+<meta name="description" content="A lightweight vitamin C and niacinamide serum for even, bright skin. Free shipping over $50. 30-day returns.">
+<link rel="canonical" href="https://www.YOURDOMAIN.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<!--
+  CONFIG (search and replace):
+  YOURDOMAIN.com        -> your custom domain
+  YOUR-STORE.myshopify  -> your Shopify store handle
+  value="1111111111"    -> real Shopify variant IDs (Admin > Products > variant URL)
+-->
+<style>
+:root{--mist:#EAF1F4;--ink:#14313D;--glacier:#6FA8C0;--deep:#0F5C78;--white:#fff;--line:#C9DCE5}
+*{box-sizing:border-box;margin:0}
+body{font:400 17px/1.6 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--mist)}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;max-width:1040px;margin:0 auto}
+.logo{font:600 24px Fraunces,serif;text-decoration:none}
+.btn{display:inline-block;background:var(--deep);color:#fff;padding:14px 28px;border-radius:999px;font-weight:800;text-decoration:none}
+.btn:hover,.btn:focus-visible{background:var(--ink)}
+:focus-visible{outline:3px solid var(--glacier);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:56px 0}
+.hero h1{font-size:clamp(40px,6vw,68px);margin-bottom:18px}
+.hero p{max-width:46ch;margin-bottom:26px}
+.bottle{aspect-ratio:3/4;border-radius:200px 200px 24px 24px;background:linear-gradient(160deg,#BFD9E6,var(--glacier));display:grid;place-items:center;font:600 28px Fraunces,serif;color:#fff;text-align:center}
+section{padding:56px 0}
+.card{background:var(--white);border-radius:24px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.price{font:600 36px Fraunces,serif;margin:8px 0 16px}
+ul.ben{padding-left:20px;margin-bottom:20px}
+label{display:block;font-weight:600;margin:12px 0 4px}
+select,input{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;font:inherit}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pay span{border:1px solid var(--line);border-radius:8px;padding:4px 12px;font-size:14px;font-weight:600}
+table{width:100%;border-collapse:collapse;background:var(--white);border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line)}
+th{background:var(--ink);color:#fff}
+.scroll{overflow-x:auto}
+details{background:var(--white);border-radius:14px;padding:16px 20px;margin-bottom:10px}
+summary{font-weight:800;cursor:pointer}
+details p{margin-top:10px}
+footer{background:var(--ink);color:#DCEAF0;padding:36px 0;font-size:15px}
+footer a{margin-right:16px}
+@media(max-width:760px){.hero,.card{grid-template-columns:1fr}.card{padding:24px}}
+@media(prefers-reduced-motion:no-preference){.bottle{animation:rise .9s ease-out both}@keyframes rise{from{transform:translateY(24px);opacity:0}}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#">Aurora Skin</a><a class="btn" href="#product">Shop now</a></header>
+<main class="wrap">
+
+<div class="hero">
+  <div>
+    <h1>Skin that looks rested, even when you aren’t.</h1>
+    <p>Daily Glow Serum pairs 10% vitamin C with 4% niacinamide to fade dark spots and even your tone in four weeks. No fragrance, no sticky finish.</p>
+    <a class="btn" href="#product">Get the serum, $38</a>
+  </div>
+  <div class="bottle" role="img" aria-label="Daily Glow Serum bottle">Daily Glow<br>Serum<br>30 ml</div>
+</div>
+
+<section id="product">
+  <div class="card">
+    <div>
+      <h2>Daily Glow Serum</h2>
+      <p class="price">$38.00</p>
+      <ul class="ben">
+        <li>10% vitamin C, 4% niacinamide</li>
+        <li>Fragrance-free, vegan, cruelty-free</li>
+        <li>Dermatologist tested on sensitive skin</li>
+      </ul>
+    </div>
+    <div>
+      <label for="variant">Size</label>
+      <select id="variant">
+        <option value="1111111111">30 ml, $38</option>
+        <option value="2222222222">60 ml, $62</option>
+      </select>
+      <label for="qty">Quantity</label>
+      <input id="qty" type="number" min="1" max="10" value="1">
+      <p style="margin-top:20px"><a id="buy" class="btn" href="#">Buy with Shopify checkout</a></p>
+      <div class="pay" aria-label="Accepted payments">
+        <span>Visa</span><span>Mastercard</span><span>PayPal</span><span>Apple Pay</span><span>Google Pay</span><span>Shop Pay</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="shipping">
+  <h2 style="margin-bottom:20px">Shipping</h2>
+  <div class="scroll"><table>
+    <tr><th>Option</th><th>Delivery</th><th>Cost</th></tr>
+    <tr><td>Standard</td><td>3–7 business days</td><td>$4.95, free over $50</td></tr>
+    <tr><td>Express</td><td>1–3 business days</td><td>$12.00</td></tr>
+    <tr><td>International</td><td>7–14 business days</td><td>From $15.00</td></tr>
+  </table></div>
+  <p style="margin-top:12px">Orders placed before 2 pm ship the same business day.</p>
+</section>
+
+<section id="policies">
+  <h2 style="margin-bottom:20px">Policies</h2>
+  <details><summary>Returns and refunds</summary><p>Return unopened or used products within 30 days for a full refund. Email support@YOURDOMAIN.com for a prepaid label. Refunds go to your original payment method within 5–10 business days.</p></details>
+  <details><summary>Shipping policy</summary><p>Orders are processed within 1 business day. You receive a tracking link by email once your parcel ships. Customs duties on international orders are paid by the buyer.</p></details>
+  <details><summary>Privacy policy</summary><p>We collect only what we need to fulfil your order and never sell your data. Payments are handled securely by Shopify Payments; we never see your full card number.</p></details>
+  <details><summary>Terms of service</summary><p>By placing an order you agree to our terms. Prices are in USD and may change without notice. Replace this text with your full terms from Shopify’s policy generator.</p></details>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p><strong>Aurora Skin</strong> &bull; www.YOURDOMAIN.com &bull; support@YOURDOMAIN.com</p>
+  <p style="margin-top:8px"><a href="#shipping">Shipping</a><a href="#policies">Policies</a><a href="#product">Shop</a></p>
+  <p style="margin-top:8px">&copy; 2026 Aurora Skin. All rights reserved.</p>
+</div></footer>
+
+<script>
+const SHOP='https://YOUR-STORE.myshopify.com';
+const v=document.getElementById('variant'),q=document.getElementById('qty'),b=document.getElementById('buy');
+function u(){b.href=`${SHOP}/cart/${v.value}:${Math.max(1,+q.value||1)}`}
+v.onchange=q.onchange=u;u();
+</script>
+</body>
+</html>
